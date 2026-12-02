@@ -431,4 +431,4 @@ The project covers critical Playwright automation topics across 35 different cla
 | Allure Report | Modern step-based reporting |
 | Extent Reports | HTML dashboard reports |
 | Screen Recording | Test video recording system |
-
+| Screenshot | Full-page and element screenshot operations |
