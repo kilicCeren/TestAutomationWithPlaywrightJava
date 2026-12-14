@@ -439,3 +439,4 @@ The project covers critical Playwright automation topics across 35 different cla
 # 🏗️ Architecture and Evolutionary Development (Evolutionary Design)
 One of the key aspects that distinguishes this project is the evolutionary development of its framework architecture over time.
 ### 1. BaseTest Strategy
+*   V1 (Initial): Retrieving screen dimensions using the Toolkit, which involves issues with compressed screens and pixel loss.
