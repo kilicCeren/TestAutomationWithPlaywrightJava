@@ -441,3 +441,4 @@ One of the key aspects that distinguishes this project is the evolutionary devel
 ### 1. BaseTest Strategy
 *   V1 (Initial): Retrieving screen dimensions using the Toolkit, which involves issues with compressed screens and pixel loss.
 *   *   V2 (Professional): Fully compatible screen scaling using BrowserContext isolation, the `--start-maximized` argument, and `setViewportSize(null)`.
+    *   CI/CD Compatibility: Automatic switching between Headless (GitHub Actions) and Headed (Local) modes depending on the environment.
