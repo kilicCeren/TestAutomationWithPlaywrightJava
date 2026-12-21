@@ -444,3 +444,5 @@ One of the key aspects that distinguishes this project is the evolutionary devel
     *   CI/CD Compatibility: Automatic switching between Headless (GitHub Actions) and Headed (Local) modes depending on the environment.
  
 ### V2 (Professional Approach)
+- BrowserContext isolation
+- ---start-maximized` support
