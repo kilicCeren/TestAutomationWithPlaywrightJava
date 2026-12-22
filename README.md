@@ -446,3 +446,4 @@ One of the key aspects that distinguishes this project is the evolutionary devel
 ### V2 (Professional Approach)
 - BrowserContext isolation
 - ---start-maximized` support
+- Use of `setViewportSize(null)`
