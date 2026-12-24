@@ -447,3 +447,4 @@ One of the key aspects that distinguishes this project is the evolutionary devel
 - BrowserContext isolation
 - ---start-maximized` support
 - Use of `setViewportSize(null)`
+- More stable screen scaling system
