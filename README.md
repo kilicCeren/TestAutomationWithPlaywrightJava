@@ -448,3 +448,5 @@ One of the key aspects that distinguishes this project is the evolutionary devel
 - ---start-maximized` support
 - Use of `setViewportSize(null)`
 - More stable screen scaling system
+
+### CI/CD-Compatible Architecture
